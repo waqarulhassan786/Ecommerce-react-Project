@@ -1,3 +1,3 @@
-# Ecommerce-react-Project
+# E-commerce Website
 
-E-commerce project built with React.
+Responsive e-commerce front end with product listings, product pages, cart and checkout. Built with React, JavaScript and Tailwind CSS.
